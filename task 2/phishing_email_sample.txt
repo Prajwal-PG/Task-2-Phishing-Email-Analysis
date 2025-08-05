@@ -1,0 +1,10 @@
+Subject: URGENT: Your account has been suspended!
+
+Dear User,
+
+We noticed suspicious activity in your bank account. Please verify your information immediately to avoid permanent suspension.
+
+Click here to verify now: http://banking-login-alert.secure-verify.com
+
+Sincerely,  
+Bank Security Team
